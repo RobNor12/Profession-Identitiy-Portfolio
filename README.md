@@ -1,5 +1,5 @@
 # Portfolio Overview 
-Hello, I am Robert Norris III, and welcome to my professional portfolio. I am a cybersecurity professional focused on bridging the gap between security engineering, automation, and incident response
+Hello, I am Robert Norris III, and welcome to my professional portfolio. I am an IT professional specializing in systems administration, infrastructure automation, and security engineering.
 
 ## 📞 How to Contact Me
 
