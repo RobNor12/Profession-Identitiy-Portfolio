@@ -18,5 +18,4 @@ Note: the best way to get in contact with me is through email
 | Google Cybersecurity Professional Certificate | Certificate | Coursera | [Google Certificate Link](https://www.coursera.org/account/accomplishments/specialization/certificate/TATDKTYEMNGM) | Completed | January 2025 |
 
 ## 🔗 Integrated Ecosystem
-* **[View my Lab Incident Analysis Portfolio](https://github.com/RobNor12/Lab-Incident-Analysis-Portfolio).**
 * **[View my Security Engineering Projects](https://github.com/RobNor12/Security-Engineering-Projects/blob/Overview/README.md).**
