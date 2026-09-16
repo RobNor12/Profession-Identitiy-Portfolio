@@ -1,21 +1,41 @@
-# Portfolio Overview 
-Hello, I am Robert Norris III, and welcome to my professional portfolio. I am an IT professional specializing in systems administration, infrastructure automation, and security engineering.
+# IT Professional Portfolio
 
-## 📞 How to Contact Me
+I am an entry-level IT professional pursuing Junior Systems Administrator and Systems Administrator I opportunities.
 
-LinkedIn: www.linkedin.com/in/robert-n-331315345
+I hold an Associate of Applied Science in Information Technology and the CompTIA Security+ certification. My hands-on projects focus on Windows Server, Active Directory, Microsoft Azure, Linux, networking, virtualization, troubleshooting, and IT automation.
 
-Email: rnorris12021@gmail.com
+## Technical Focus
 
-Note: the best way to get in contact with me is through email
+* Windows Server and Active Directory
+* Microsoft Azure and hybrid infrastructure
+* Linux administration
+* DNS, TCP/IP, subnetting, and network troubleshooting
+* PowerShell and Python automation
+* Virtualization
+* Technical documentation and troubleshooting
 
-## 👨‍💻 Credentials
+## Featured Projects
 
-| Crediental name | Crediental Classification | Issuing Authority | Crediental Link | Status | Completion date |  
-| :--- | :--- |:--- | :--- | :--- | :--- |
-| Associates of Applied Sciences: Information Technology | Associates degree | Pearl River Community Collage(Popularville, Mississippi) | N/A | Graduated | May, 2025 |
-| CompTIA Security+ | Certification | CompTIA | [Security+ Link](https://cp.certmetrics.com/comptia/en/public/verify/credential/231ES6TY4EVE2QK2) | Completed | April 2025-2028|
-| Google IT Support Certificate | Certificate | Coursera | [Google Certificate Link](https://www.coursera.org/account/accomplishments/specialization/certificate/45KUVOFYSUR9) | Completed | October 2025 |
+* Azure Hybrid Active Directory Lab
+* Local Active Directory Homelab
+* Automated Credential & Identity Lifecycle Manager
 
-## 🔗 Integrated Ecosystem
-* **[View my IT Engineering Projects](https://github.com/RobNor12/IT-Automation-Engineering).**
+## Credentials
+
+| Credential | Issuing Organization | Status | Date |
+|---|---|---|---|
+| Associate of Applied Science in Information Technology | Pearl River Community College | Graduated | May 2025 |
+| CompTIA Security+ | CompTIA | Active | April 2025–April 2028 |
+| Google IT Support Certificate | Google/Coursera | Completed | October 2025 |
+
+## Contact
+
+* LinkedIn: [Robert Norris, III](https://www.linkedin.com/in/robert-n-331315345/)
+* Email: [rnorris12021@gmail.com](mailto:rnorris12021@gmail.com)
+
+## Featured Projects
+
+My hands-on infrastructure and automation projects are available in my project repository:
+
+[View IT Infrastructure & Automation Projects](https://github.com/RobNor12/IT-Automation-Engineering)
+
