@@ -16,6 +16,7 @@ I hold an Associate of Applied Science in Information Technology and the CompTIA
 
 ## Featured Projects
 
+* IT help desk homelab
 * Azure Hybrid Active Directory Lab
 * Local Active Directory Homelab
 * Automated Credential & Identity Lifecycle Manager
