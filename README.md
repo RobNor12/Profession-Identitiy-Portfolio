@@ -20,6 +20,7 @@ I hold an Associate of Applied Science in Information Technology and the CompTIA
 * Azure Hybrid Active Directory Lab
 * Local Active Directory Homelab
 * Automated Credential & Identity Lifecycle Manager
+* Microsoft 365 Lab
 
 ## Credentials
 
