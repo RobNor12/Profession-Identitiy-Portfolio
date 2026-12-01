@@ -1,6 +1,6 @@
 # IT Professional Portfolio
 
-I am an entry-level IT professional pursuing Junior Systems Administrator and Systems Administrator I opportunities.
+I am an entry-level IT professional pursuing Support Technician opportunities.
 
 I hold an Associate of Applied Science in Information Technology and the CompTIA Security+ certification. My hands-on projects focus on Windows Server, Active Directory, Microsoft Azure, Linux, networking, virtualization, troubleshooting, and IT automation.
 
